@@ -1,0 +1,128 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./context/**/*.{js,ts,jsx,tsx}",
+  ],
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        // Brand — emerald green
+        brand: {
+          50:  "#f0fdf4",
+          100: "#dcfce7",
+          200: "#bbf7d0",
+          300: "#86efac",
+          400: "#4ade80",
+          500: "#22c55e",
+          600: "#16a34a",
+          700: "#15803d",
+          800: "#166534",
+          900: "#14532d",
+        },
+        // Surface layers (dark theme)
+        surface: {
+          DEFAULT:  "#0b1120",
+          elevated: "#111827",
+          card:     "#1a2235",
+          hover:    "#1f2d45",
+          border:   "#2a3a54",
+          muted:    "#3d5068",
+        },
+        // Accent colours for charts and signals
+        accent: {
+          blue:    "#3b82f6",
+          purple:  "#8b5cf6",
+          pink:    "#ec4899",
+          orange:  "#f97316",
+          red:     "#ef4444",
+          yellow:  "#eab308",
+          cyan:    "#06b6d4",
+          teal:    "#14b8a6",
+        },
+        // Semantic
+        danger:  "#ef4444",
+        warning: "#f97316",
+        success: "#22c55e",
+        info:    "#3b82f6",
+      },
+      fontFamily: {
+        sans:    ["'DM Sans'",     "system-ui", "sans-serif"],
+        display: ["'Syne'",        "system-ui", "sans-serif"],
+        mono:    ["'IBM Plex Mono'","monospace"],
+        num:     ["'DM Mono'",     "monospace"],
+      },
+      fontSize: {
+        "2xs": ["0.65rem",  { lineHeight: "1rem" }],
+        "xs":  ["0.75rem",  { lineHeight: "1.125rem" }],
+        "sm":  ["0.875rem", { lineHeight: "1.375rem" }],
+        "base":["1rem",     { lineHeight: "1.6rem" }],
+        "lg":  ["1.125rem", { lineHeight: "1.75rem" }],
+        "xl":  ["1.25rem",  { lineHeight: "1.875rem" }],
+        "2xl": ["1.5rem",   { lineHeight: "2rem" }],
+        "3xl": ["1.875rem", { lineHeight: "2.25rem" }],
+        "4xl": ["2.25rem",  { lineHeight: "2.5rem" }],
+        "5xl": ["3rem",     { lineHeight: "1.1" }],
+      },
+      spacing: {
+        "18": "4.5rem",
+        "22": "5.5rem",
+        "68": "17rem",
+        "72": "18rem",
+        "88": "22rem",
+      },
+      borderRadius: {
+        "sm":  "6px",
+        "DEFAULT": "8px",
+        "md":  "10px",
+        "lg":  "14px",
+        "xl":  "18px",
+        "2xl": "24px",
+        "3xl": "32px",
+      },
+      boxShadow: {
+        "card":    "0 1px 3px rgba(0,0,0,0.4), 0 4px 12px rgba(0,0,0,0.3)",
+        "card-lg": "0 4px 6px rgba(0,0,0,0.4), 0 12px 24px rgba(0,0,0,0.4)",
+        "glow-brand": "0 0 24px rgba(34,197,94,0.25)",
+        "glow-blue":  "0 0 24px rgba(59,130,246,0.25)",
+        "inner-brand":"inset 0 1px 0 rgba(34,197,94,0.12)",
+      },
+      backgroundImage: {
+        "grid-pattern": "linear-gradient(rgba(42,58,84,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(42,58,84,0.5) 1px, transparent 1px)",
+        "surface-gradient": "linear-gradient(135deg, #0b1120 0%, #111827 100%)",
+        "card-gradient":    "linear-gradient(135deg, #1a2235 0%, #1f2d45 100%)",
+        "brand-gradient":   "linear-gradient(135deg, #22c55e 0%, #16a34a 100%)",
+        "danger-gradient":  "linear-gradient(135deg, #ef4444 0%, #dc2626 100%)",
+      },
+      backgroundSize: {
+        "grid": "40px 40px",
+      },
+      animation: {
+        "fade-in":     "fadeIn 0.4s ease-out",
+        "slide-up":    "slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
+        "slide-right": "slideRight 0.4s cubic-bezier(0.16, 1, 0.3, 1)",
+        "scale-in":    "scaleIn 0.3s cubic-bezier(0.16, 1, 0.3, 1)",
+        "pulse-brand": "pulseBrand 2s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+        "shimmer":     "shimmer 1.8s linear infinite",
+        "float":       "float 3s ease-in-out infinite",
+        "count-up":    "countUp 0.6s ease-out",
+      },
+      keyframes: {
+        fadeIn:    { from: { opacity: "0" },                     to: { opacity: "1" } },
+        slideUp:   { from: { opacity: "0", transform: "translateY(16px)" }, to: { opacity: "1", transform: "translateY(0)" } },
+        slideRight:{ from: { opacity: "0", transform: "translateX(-16px)" }, to: { opacity: "1", transform: "translateX(0)" } },
+        scaleIn:   { from: { opacity: "0", transform: "scale(0.95)" }, to: { opacity: "1", transform: "scale(1)" } },
+        pulseBrand:{ "0%,100%": { opacity: "1" }, "50%": { opacity: "0.6" } },
+        shimmer:   { "0%": { backgroundPosition: "-200% 0" }, "100%": { backgroundPosition: "200% 0" } },
+        float:     { "0%,100%": { transform: "translateY(0)" }, "50%": { transform: "translateY(-6px)" } },
+        countUp:   { from: { opacity: "0", transform: "translateY(8px)" }, to: { opacity: "1", transform: "translateY(0)" } },
+      },
+      transitionTimingFunction: {
+        "spring": "cubic-bezier(0.16, 1, 0.3, 1)",
+      },
+    },
+  },
+  plugins: [],
+};

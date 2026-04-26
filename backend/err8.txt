@@ -1,0 +1,293 @@
+﻿.\.venv\Scripts\python : C
+:\Users\yashw\OneDrive\Des
+ktop\AI Financial Copilot\
+backend\.venv\lib\site-pac
+kages\pydantic\_internal\_
+fields.py:160: 
+UserWarning: Field 
+"model_type" has conflict 
+with protected namespace 
+"model_".
+At line:1 char:1
++ .\.venv\Scripts\python 
+-c "import main" 2> 
+err.txt
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (C  
+  :\Users\yashw\...spac   
+ e "model_".:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+
+You may be able to 
+resolve this warning by 
+setting `model_config['pro
+tected_namespaces'] = ()`.
+  warnings.warn(
+Traceback (most recent 
+call last):
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\type_adapter.py", 
+line 210, in __init__
+    core_schema = 
+_getattr_no_parents(type, 
+'__pydantic_core_schema__'
+)
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\type_adapter.py", 
+line 98, in 
+_getattr_no_parents
+    raise 
+AttributeError(attribute)
+AttributeError: 
+__pydantic_core_schema__
+
+During handling of the 
+above exception, another 
+exception occurred:
+
+Traceback (most recent 
+call last):
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\_internal\_generate
+_schema.py", line 691, in 
+_resolve_forward_ref
+    obj = _typing_extra.ev
+al_type_backport(obj, glob
+alns=self._types_namespace
+)
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\_internal\_typing_e
+xtra.py", line 254, in 
+eval_type_backport
+    return 
+typing._eval_type(  # 
+type: ignore
+  File "C:\Users\yashw\App
+Data\Local\Programs\Python
+\Python310\lib\typing.py",
+ line 327, in _eval_type
+    return 
+t._evaluate(globalns, 
+localns, recursive_guard)
+  File "C:\Users\yashw\App
+Data\Local\Programs\Python
+\Python310\lib\typing.py",
+ line 694, in _evaluate
+    eval(self.__forward_co
+de__, globalns, localns),
+  File "<string>", line 
+1, in <module>
+NameError: name 'Request' 
+is not defined
+
+The above exception was 
+the direct cause of the 
+following exception:
+
+Traceback (most recent 
+call last):
+  File "<string>", line 
+1, in <module>
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial 
+Copilot\backend\main.py", 
+line 24, in <module>
+    from api.routes 
+import auth, 
+transactions, analytics, 
+chat
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+api\routes\auth.py", line 
+227, in <module>
+    async def signup(
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\fa
+stapi\routing.py", line 
+944, in decorator
+    self.add_api_route(
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\fa
+stapi\routing.py", line 
+883, in add_api_route
+    route = route_class(
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\fa
+stapi\routing.py", line 
+517, in __init__
+    get_parameterless_sub_
+dependant(depends=depends,
+ path=self.path_format),
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\fa
+stapi\dependencies\utils.p
+y", line 124, in get_param
+eterless_sub_dependant
+    return get_sub_dependa
+nt(depends=depends, depend
+ency=depends.dependency, 
+path=path)
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\fa
+stapi\dependencies\utils.p
+y", line 147, in 
+get_sub_dependant
+    sub_dependant = 
+get_dependant(
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\fa
+stapi\dependencies\utils.p
+y", line 261, in 
+get_dependant
+    type_annotation, 
+depends, param_field = 
+analyze_param(
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\fa
+stapi\dependencies\utils.p
+y", line 444, in 
+analyze_param
+    field = 
+create_response_field(
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\fa
+stapi\utils.py", line 99, 
+in create_response_field
+    return 
+ModelField(**kwargs)  # 
+type: ignore[arg-type]
+  File "<string>", line 
+6, in __init__
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\fa
+stapi\_compat.py", line 
+109, in __post_init__
+    self._type_adapter: 
+TypeAdapter[Any] = 
+TypeAdapter(
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\type_adapter.py", 
+line 212, in __init__
+    core_schema = 
+_get_schema(type, 
+config_wrapper, parent_dep
+th=_parent_depth + 1)
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\type_adapter.py", 
+line 81, in _get_schema
+    schema = 
+gen.generate_schema(type_)
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\_internal\_generate
+_schema.py", line 502, in 
+generate_schema
+    schema = self._generat
+e_schema_inner(obj)
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\_internal\_generate
+_schema.py", line 737, in 
+_generate_schema_inner
+    return self._annotated
+_schema(obj)
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\_internal\_generate
+_schema.py", line 1748, 
+in _annotated_schema
+    source_type, 
+*annotations = self._get_a
+rgs_resolving_forward_refs
+(
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\_internal\_generate
+_schema.py", line 715, in 
+_get_args_resolving_forwar
+d_refs
+    args = tuple([self._re
+solve_forward_ref(a) if 
+isinstance(a, ForwardRef) 
+else a for a in args])
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\_internal\_generate
+_schema.py", line 715, in 
+<listcomp>
+    args = tuple([self._re
+solve_forward_ref(a) if 
+isinstance(a, ForwardRef) 
+else a for a in args])
+  File "C:\Users\yashw\One
+Drive\Desktop\AI 
+Financial Copilot\backend\
+.venv\lib\site-packages\py
+dantic\_internal\_generate
+_schema.py", line 693, in 
+_resolve_forward_ref
+    raise PydanticUndefine
+dAnnotation.from_name_erro
+r(e) from e
+pydantic.errors.PydanticUn
+definedAnnotation: name 
+'Request' is not defined
+
+For further information 
+visit https://errors.pydan
+tic.dev/2.7/u/undefined-an
+notation

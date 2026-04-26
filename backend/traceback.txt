@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "C:\Users\yashw\OneDrive\Desktop\AI Financial Copilot\backend\test.py", line 2, in <module>
+    import main
+  File "C:\Users\yashw\OneDrive\Desktop\AI Financial Copilot\backend\main.py", line 24, in <module>
+    from api.routes import auth, transactions, analytics, chat
+  File "C:\Users\yashw\OneDrive\Desktop\AI Financial Copilot\backend\api\routes\auth.py", line 377, in <module>
+    async def refresh_access_token(
+  File "C:\Users\yashw\OneDrive\Desktop\AI Financial Copilot\backend\.venv\lib\site-packages\fastapi\routing.py", line 944, in decorator
+    self.add_api_route(
+  File "C:\Users\yashw\OneDrive\Desktop\AI Financial Copilot\backend\.venv\lib\site-packages\fastapi\routing.py", line 883, in add_api_route
+    route = route_class(
+  File "C:\Users\yashw\OneDrive\Desktop\AI Financial Copilot\backend\.venv\lib\site-packages\fastapi\routing.py", line 513, in __init__
+    self.dependant = get_dependant(path=self.path_format, call=self.endpoint)
+  File "C:\Users\yashw\OneDrive\Desktop\AI Financial Copilot\backend\.venv\lib\site-packages\fastapi\dependencies\utils.py", line 261, in get_dependant
+    type_annotation, depends, param_field = analyze_param(
+  File "C:\Users\yashw\OneDrive\Desktop\AI Financial Copilot\backend\.venv\lib\site-packages\fastapi\dependencies\utils.py", line 444, in analyze_param
+    field = create_response_field(
+  File "C:\Users\yashw\OneDrive\Desktop\AI Financial Copilot\backend\.venv\lib\site-packages\fastapi\utils.py", line 101, in create_response_field
+    raise fastapi.exceptions.FastAPIError(
+fastapi.exceptions.FastAPIError: Invalid args for response field! Hint: check that typing.Optional[starlette.requests.Request] is a valid Pydantic field type. If you are using a return type annotation that is not a valid Pydantic field (e.g. Union[Response, dict, None]) you can disable generating the response model from the type annotation with the path operation decorator parameter response_model=None. Read more: https://fastapi.tiangolo.com/tutorial/response-model/
